@@ -23,3 +23,7 @@ class FutureDateError(DomainError):
 
 class InvalidBudgetError(DomainError):
     """The monthly budget is not greater than zero."""
+
+
+class InvalidPeriodError(DomainError):
+    """The year or month is not valid."""
