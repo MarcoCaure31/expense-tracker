@@ -1,9 +1,9 @@
 from decimal import Decimal
 
 import pytest
-from expense_tracker.domain.budget_status import BudgetStatus, evaluate_budget
 
 from expense_tracker.domain.budget import Budget
+from expense_tracker.domain.budget_status import BudgetStatus, evaluate_budget
 from expense_tracker.domain.category import Category
 from expense_tracker.domain.errors import InvalidBudgetError
 
